@@ -16,6 +16,25 @@ Frontend Developer focused on building modern, fast and polished digital experie
 
 ---
 
+## ⚽ Currently building — Pura Cantera
+
+**Football career-mode web game**, built from scratch and in active development.
+
+Create your player and take them from the youth ranks to retirement: every season brings decisions, press, fans and locker-room events that shape the career. Finals and international tournaments (World Cup, Copa América, Euro) are played through skill-based minigames instead of being auto-simulated.
+
+- 🧠 Reputation system across 4 factions (fans, press, locker room, board)
+- 🏆 Playable tournaments with group stage + knockouts
+- 🎮 Skill minigames: timing, reaction, precision, memory and sequences
+- 💰 Salary, in-game shop and achievements
+
+`React` `TypeScript` `Vite` `Zustand`
+
+[![Play Pura Cantera](https://img.shields.io/badge/▶_Play_now-puracantera.online-5B21B6?style=for-the-badge)](https://www.puracantera.online)
+
+> 🔒 Source code is private.
+
+---
+
 ## 🛠️ Tech Stack
 
 **Frontend**
